@@ -34,6 +34,7 @@ Four labs from the Decision and Machine Learning course at Centrale Lille, cover
 │   └── data3.npy, data5.npy      # MNIST images of 3s and 5s
 ├── lab3/lab3.ipynb               # iris (loaded from scikit-learn)
 ├── lab4/lab4.ipynb               # Olivetti faces (downloaded by scikit-learn on first run)
+├── report/                       # Report (PDF, in French)
 ├── docs/                         # Figures used in this README
 └── requirements.txt
 ```
