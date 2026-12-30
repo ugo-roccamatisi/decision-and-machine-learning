@@ -2,6 +2,8 @@
 
 Four labs from the Decision and Machine Learning course at Centrale Lille, covering the core supervised and unsupervised methods with scikit-learn, each checked against the closed-form solution from the lecture when one exists.
 
+**Report (in French, 3 pages): [report/report_machine_learning.pdf](report/report_machine_learning.pdf)**
+
 ![First 40 eigenfaces of the Olivetti dataset](docs/eigenfaces.png)
 
 ## Highlights
@@ -9,7 +11,7 @@ Four labs from the Decision and Machine Learning course at Centrale Lille, cover
 - **Linear, ridge and LASSO regression** on the prostate cancer dataset: scikit-learn coefficients matched to the closed-form solutions, regularization paths, and λ chosen by 5-fold cross-validation (test MSE 0.522 vs 0.540 without regularization).
 - **Classification of handwritten 3s and 5s** (MNIST): logistic regression at 93.8% test accuracy, precision-recall trade-off along the decision threshold, and KNN with k chosen by cross-validation at **97.0%**.
 - **Decision trees and random forests** on Fisher's iris: tree interpretation, decision regions (petals 96.7% vs sepals 60.0%), out-of-bag error and feature importances.
-- **PCA on the Olivetti faces**: 123 components explain 95% of the variance of 4,096 pixels; eigenfaces, reconstruction quality, and a cross-validated comparison showing that 50 components keep 96.3% accuracy with a 6 times faster fit.
+- **PCA on the Olivetti faces**: 123 components explain 95% of the variance of 4,096 pixels; eigenfaces, reconstruction quality, and a cross-validated comparison showing that 50 components keep 96.3% accuracy with a fit about 3 times faster.
 
 ## Contents
 
